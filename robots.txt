@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /teasoft-site.json
+
+Sitemap: https://adbindra.github.io/kensington-and-rowe-solicitors/sitemap.xml
